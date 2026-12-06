@@ -1,0 +1,8 @@
+public class Student
+{
+    public int Id { get; set; }
+    public int UserId {get;set;}
+    public User User { get; set; } = null!;
+
+    public ICollection<Enrollment> Enrollments { get; set; } = new List<Enrollment>();
+}
