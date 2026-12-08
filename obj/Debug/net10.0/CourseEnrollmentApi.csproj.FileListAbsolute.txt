@@ -1,11 +1,3 @@
-/Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/obj/Debug/net10.0/CourseEnrollmentApi.csproj.AssemblyReference.cache
-/Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/obj/Debug/net10.0/rpswa.dswa.cache.json
-/Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/obj/Debug/net10.0/CourseEnrollmentApi.GeneratedMSBuildEditorConfig.editorconfig
-/Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/obj/Debug/net10.0/CourseEnrollmentApi.AssemblyInfoInputs.cache
-/Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/obj/Debug/net10.0/CourseEnrollmentApi.AssemblyInfo.cs
-/Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/obj/Debug/net10.0/CourseEnrollmentApi.csproj.CoreCompileInputs.cache
-/Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/obj/Debug/net10.0/CourseEnrollmentApi.MvcApplicationPartsAssemblyInfo.cs
-/Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/obj/Debug/net10.0/CourseEnrollmentApi.MvcApplicationPartsAssemblyInfo.cache
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/appsettings.Development.json
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/appsettings.json
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/CourseEnrollmentApi.staticwebassets.endpoints.json
@@ -14,6 +6,7 @@
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/CourseEnrollmentApi.runtimeconfig.json
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/CourseEnrollmentApi.dll
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/CourseEnrollmentApi.pdb
+/Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/BCrypt-Net-Next.dll
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/Humanizer.dll
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/Microsoft.Bcl.AsyncInterfaces.dll
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/Microsoft.Build.Locator.dll
@@ -106,6 +99,15 @@
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/obj/Debug/net10.0/CourseEnrollmentApi.csproj.AssemblyReference.cache
+/Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/obj/Debug/net10.0/rpswa.dswa.cache.json
+/Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/obj/Debug/net10.0/CourseEnrollmentApi.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/obj/Debug/net10.0/CourseEnrollmentApi.AssemblyInfoInputs.cache
+/Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/obj/Debug/net10.0/CourseEnrollmentApi.AssemblyInfo.cs
+/Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/obj/Debug/net10.0/CourseEnrollmentApi.csproj.CoreCompileInputs.cache
+/Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/obj/Debug/net10.0/CourseEnrollmentApi.MvcApplicationPartsAssemblyInfo.cs
+/Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/obj/Debug/net10.0/CourseEnrollmentApi.MvcApplicationPartsAssemblyInfo.cache
+/Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/obj/Debug/net10.0/CourseEnrollmentApi.sourcelink.json
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/obj/Debug/net10.0/rjimswa.dswa.cache.json
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json

@@ -14,19 +14,58 @@ public class EnrollmentService : IEnrollmentService
         _courseRepo = courseRepo;
     }
 
-    public Task<bool> CancelAsync(int id)
+    public async Task<bool> CancelAsync(int id)
     {
-        throw new NotImplementedException();
+        var enrollment = await _enrollmentRepo.GetByIdAsync(id);
+        if (enrollment is null) return false;
+        await _enrollmentRepo.DeleteAsync(enrollment);
+        return true;
     }
 
-    public Task<EnrollmentResult> EnrollAsync(CreateEnrollmentDtos dto)
+    public async Task<EnrollmentResult> EnrollAsync(CreateEnrollmentDtos dto)
     {
-        var student = _studentRepo;
-        throw new NotImplementedException();
+        var student = await _studentRepo.GetStudentByIdAsync(dto.StudentId);
+
+        if (student is null)
+            return new EnrollmentResult { Status = EnrollmentStatus.StudentNotFound };
+        var course = await _courseRepo.GetByIdAsync(dto.CourseId);
+        if (course is null)
+            return new EnrollmentResult { Status = EnrollmentStatus.CourseNotFound };
+        if (await _enrollmentRepo.ExistsAsync(dto.StudentId, dto.CourseId))
+            return new EnrollmentResult { Status = EnrollmentStatus.AlreadyEnrolled };
+
+        var enrollment = new Enrollment
+        {
+            StudentId = dto.StudentId,
+            CourseId = dto.CourseId,
+            EnrolledAt = DateTime.UtcNow
+        };
+
+        await _enrollmentRepo.AddAsync(enrollment);
+        return new EnrollmentResult
+        {
+            Status = EnrollmentStatus.Success,
+            Enrollment = new EnrollmentDto
+            {
+                Id = enrollment.Id,
+                CourseId = enrollment.CourseId,
+                StudentId = enrollment.StudentId,
+                CourseTitle = course.Title,
+                EnrolledAt = enrollment.EnrolledAt
+            }
+        };
     }
 
-    public Task<List<EnrollmentDto>> GetByStudentIdAsync(int studentId)
+    public async Task<List<EnrollmentDto>> GetByStudentIdAsync(int studentId)
     {
-        throw new NotImplementedException();
+        var enrollments = await _enrollmentRepo.GetByStudentIdAsync(studentId);
+        return enrollments.Select(e => new EnrollmentDto
+        {
+            Id = e.Id,
+            StudentId = e.StudentId,
+            CourseId = e.CourseId,
+            CourseTitle = e.Course.Title,
+            EnrolledAt = e.EnrolledAt
+        }).ToList();
     }
 }
