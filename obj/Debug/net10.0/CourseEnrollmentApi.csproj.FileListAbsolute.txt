@@ -8,6 +8,7 @@
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/CourseEnrollmentApi.pdb
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/BCrypt-Net-Next.dll
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/Humanizer.dll
+/Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/Microsoft.AspNetCore.Authentication.JwtBearer.dll
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/Microsoft.Bcl.AsyncInterfaces.dll
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/Microsoft.Build.Locator.dll
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/Microsoft.CodeAnalysis.dll
@@ -21,6 +22,12 @@
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Design.dll
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Relational.dll
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/Microsoft.Extensions.DependencyModel.dll
+/Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/Microsoft.IdentityModel.Abstractions.dll
+/Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/Microsoft.IdentityModel.Logging.dll
+/Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/Microsoft.IdentityModel.Protocols.dll
+/Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/Microsoft.IdentityModel.Tokens.dll
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/Microsoft.OpenApi.dll
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/Mono.TextTemplating.dll
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/MySqlConnector.dll
@@ -34,6 +41,7 @@
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/System.Composition.Hosting.dll
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/System.Composition.Runtime.dll
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/System.Composition.TypedParts.dll
+/Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/System.IdentityModel.Tokens.Jwt.dll
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.resources.dll
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.resources.dll
 /Users/Foresight/Documents/DotNetProjects/CourseEnrollmentApi/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.resources.dll
